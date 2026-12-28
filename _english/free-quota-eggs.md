@@ -1,5 +1,5 @@
 ---
-source_sha256: 8424b27a841198d41f413b27b0ae5b77ac2c1fed6da4d99f8d644a8512aaec6e
+source_sha256: c125ba0298aedca866d7a8cde1300635b2ede77de0e0cfecc3abd4fe27b8fffa
 title: "Programmers Collect Free Eggs Too. We Just Call Them Credits."
 date: 2026-12-28
 lang: en
@@ -50,5 +50,3 @@ Generating it may be cheap. Whether you are willing to look after it later often
 That is why I think the joke works best at our own expense. The eggs older people bring home can go into dinner that evening. Programmers cannot always say when they will use the code they collected.
 
 Next time another new project sounds tempting, try opening the last one first. Use it for something, and fix whatever gets in the way. If even opening it feels unappealing, going to bed early tonight will not have cost you anything.
-
-*The two-in-the-morning scene is a humorous illustration and does not describe a specific Codex allowance policy.*
