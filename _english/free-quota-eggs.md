@@ -1,19 +1,19 @@
 ---
-source_sha256: ffae8acca3e840937789a5ecb87b58e4305e623b642d74e5e7e6c889e8bee6ca
+source_sha256: 8424b27a841198d41f413b27b0ae5b77ac2c1fed6da4d99f8d644a8512aaec6e
 title: "Programmers Collect Free Eggs Too. We Just Call Them Credits."
 date: 2026-12-28
 lang: en
 translation_key: free-quota-eggs
 permalink: /en/2026/12/28/free-quota-eggs/
-description: "We laugh at people queuing for free eggs, then refuse to leave our own free AI credits unused. Free offers can make us ask how much we can use before asking what we need to do."
+description: "Queuing for free eggs looks like a waste of time, until we lose sleep over free AI credits. We have plenty of generated code, but cannot say when we will open it again."
 tags: [Life, Essay, AI]
 ---
 
-Today's illustrated post from Shanghaike tells a rather pointed joke: someone walks past older people queuing for free eggs and wonders whether it is worth the trouble. At two in the morning, that same person is still at a computer, reluctant to waste their free Codex allowance.
+There is a joke about a programmer who sees older people queuing for free eggs during the day and wonders why they bother. At two in the morning, the same programmer is still at the computer, using free Codex credits to build little tools with no immediate use.
 
-The punchline reads: “The code can be useless. The free allowance must not go unused.”
+One tool is finished, and another sounds tempting. They are tired, but there are credits left. Might as well write a little more.
 
-Replace eggs with credits, replace queuing with typing, and wrap the whole thing in “learning new technology.” Suddenly it becomes harder to recognize ourselves.
+The code can be useless. The free allowance must not go unused.
 <!--break-->
 
 <figure>
@@ -21,52 +21,34 @@ Replace eggs with credits, replace queuing with typing, and wrap the whole thing
   <figcaption>AI-generated editorial illustration, not an actual product interface.</figcaption>
 </figure>
 
-## Free offers can reverse the order of work
+It is easy enough to understand the programmer. Collecting eggs sounds like chasing a bargain. Writing code with a new tool sounds rather more industrious. Even if the result goes unused, you can say you got familiar with a new tool.
 
-Usually, writing a program should start with a problem and then move to finding a tool. Monthly accounts are tedious to organize, so write a script. Several machines have inconsistent settings, so build a small utility.
+Usually, a small utility starts with something that needs doing. Accounts are tedious to organize, so write a script. Several files need the same manual changes every time, so automate them. You use the result, then fix whatever makes it awkward.
 
-But a free allowance can turn that around. The tool is already there; surely we should find something for it to do. We can invent a few requirements where none existed before.
+Free credits can reverse that order. First comes the tool, then the search for something to do with it. Generate a page, decide it looks good, and add a backend. With that in place, why not add login too? Features accumulate, while the reason for starting matters less and less.
 
-Generate a page, add a backend, then decide we might as well turn it into a complete product. The code keeps growing, without necessarily bringing us closer to the original problem.
+It can be hard to stop. Something that used to take half a day now appears in front of you, section by section. That feels good. After finishing one tool, making another seems like little extra work. Whether any of it will be useful tomorrow can wait until tomorrow.
 
-The hardest thing to admit at that point is that the project might not need to exist. Admitting it makes the last few hours difficult to justify. Adding more features can make the project seem a little more useful.
+The more you have written, the harder it becomes to admit you do not need it. You have already put in all this effort; surely it should amount to something. So you add features, hoping to turn it into something you will need one day.
 
-**The real power of “free” is how quietly it replaces “Do I need this?” with “Am I losing out if I don't use it?”**
+The allowance is getting used and the project looks increasingly substantial. It is easy to feel you have accomplished quite a lot. But ask whose problem it solves, and the answer might take a while.
 
-At least someone bringing home eggs knows what dinner might be. After generating a pile of code, we sometimes cannot say when we will open it again.
+Of course, practising with free tools can teach you things. What I would want to know is where the learning actually happened.
 
-## A developer's bargain comes with a little respectability
+If you worked out how a piece of code works, or why a particular approach was unsuitable, the evening taught you something. But if you kept approving whatever the AI wrote and sent every error straight back, you might end up with a working program without understanding how it got there. On the next project, you may have to ask everything again.
 
-We readily notice the time other people spend queuing. We are less willing to count the time we spend tinkering.
+There is also the time involved. We count other people's time quite carefully and are rather less precise with our own.
 
-To save a subscription fee, we study promotional rules, try different tools, move context between them, and spend half a day debugging generated code. The money saved is easy to count. The lost sleep and the work delayed the next day tend to be left out.
+Watching older people queue, we wonder whether they could spend that hour better. Then we spend our own time studying promotional rules, switching tools, explaining the project all over again, and debugging the code to save a subscription fee. That usually gets counted as tinkering with technology.
 
-For developers, a little pride can get mixed in too. Collecting eggs sounds like chasing a bargain; collecting credits sounds like exploring tools. One hardly seems worth showing off, while the other can become a screenshot announcing another new project.
+The money was saved, and the time was spent. If it was fun, fine; people can spend an evening gaming too. Enjoying yourself and becoming more efficient are different things. There is no need to insist that the former was the latter.
 
-Of course, tinkering can teach us things. But “learning” cannot settle the bill every time. Did we understand a problem? Can we read the code without AI explaining it? Will a similar task involve fewer wrong turns next time? Those are signs of what we actually learned.
+And if you actually use generated code over the long term, there is more work ahead. Open it after a while, for instance, and the environment may have changed or a dependency may refuse to install. An input you had not considered can cause another error. Someone still needs to read the code, find the cause, and fix it.
 
-A few extra folders do not establish that we have gained a few extra skills.
+Generating it may be cheap. Whether you are willing to look after it later often says more about whether you need it. If you use a tool every day, you will find a way to finish it even when credits run short. If you used it once and never wanted to open it again, another allowance might only produce another folder.
 
-What makes the original comparison between older people and programmers so good is how it strips away that respectability. Everyone likes a bargain. We just collect things that our own way of life makes easier to justify.
+That is why I think the joke works best at our own expense. The eggs older people bring home can go into dinner that evening. Programmers cannot always say when they will use the code they collected.
 
-## Take the eggs, without giving yourself away
+Next time another new project sounds tempting, try opening the last one first. Use it for something, and fix whatever gets in the way. If even opening it feels unappealing, going to bed early tonight will not have cost you anything.
 
-I do not think the lesson of this joke needs to be “avoid everything free.” Saving money is welcome, and free tools really do give more people a chance to try things.
-
-Writing a little utility for fun is fine too. Entertainment does not need to prove its usefulness. If we know we are playing, there is no need to book it as a gain in productivity.
-
-The shift to watch for is starting out using a tool to finish something, then finding things to do just to keep using it. A day that should already be over drags on because “one more run doesn't cost anything.”
-
-Code also differs from eggs: putting it away does not necessarily mean we can forget about it. A utility intended for long-term use still needs someone to read its code, test edge cases, handle dependencies, and fix failures. Saving money on generation does not make maintenance free.
-
-So instead of watching the remaining allowance, I would rather ask: if these credits disappeared tomorrow, would I still want to do this?
-
-If yes, carry on. If it has no immediate use but is enjoyable, carry on too. If the only reason is that leaving free credits unused feels wasteful, shutting the computer has not cost us anything.
-
-This essay does not need to decide whether queuing for eggs is worthwhile for older people. They know whether those eggs are useful to them. With our own free allowance, we often find the calculation harder.
-
-**Before laughing at someone else next time, look through your downloads and project folders.**
-
-There might already be a whole fridge of eggs in there, without a single one ever eaten.
-
-*Expanded from Shanghaike's illustrated post and caption, “Every Generation Has Its Own Free Eggs to Collect.” The two-in-the-morning scene follows the original comic's premise and does not describe a specific Codex allowance policy.*
+*The two-in-the-morning scene is a humorous illustration and does not describe a specific Codex allowance policy.*
