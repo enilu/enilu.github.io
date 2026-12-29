@@ -67,6 +67,20 @@ pre code{
 .post-full .content tbody tr:nth-child(even) {
   background-color: #f8fafc;
 }
+.post-full .content figure {
+  margin: 20px 0;
+}
+.post-full .content figure img {
+  display: block;
+  margin: 0 auto;
+}
+.post-full .content figcaption {
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #999;
+  text-align: center;
+}
 #footer p {
     line-height: 10px;
     /* margin-bottom: 0px; */

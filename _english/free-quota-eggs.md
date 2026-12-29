@@ -1,5 +1,5 @@
 ---
-source_sha256: 32bef1e1c004e1dfdf70aaa56636be9a10f8b0658737d24fa9bb47f92048a0cb
+source_sha256: 78ace9de019535002b510e1e0d63fd80080bfee19cf8de342aee817e11949d10
 title: "Programmers Collect Free Eggs Too. We Just Call Them Credits."
 date: 2026-12-28
 lang: en
@@ -18,7 +18,7 @@ The code can be useless. The free allowance must not go unused.
 
 <figure>
   <img src="{{ '/assets/images/2026/free-quota-eggs.png' | relative_url }}" alt="An egg carton on a desk echoes glowing eggs on a computer screen, beside an hourglass and a coffee cup" style="max-width:100%;height:auto;">
-  <figcaption>AI-generated editorial illustration, not an actual product interface.</figcaption>
+  <figcaption>AI-generated editorial illustration</figcaption>
 </figure>
 
 Collecting eggs sounds like chasing a bargain. Writing code with a new tool sounds rather more industrious—even if the result never gets used, you can still call it getting familiar with a new tool. To save a subscription fee, we spend an hour or two reading promotional rules, switching accounts, re-explaining the project context to another tool, and debugging whatever it generates, barely giving the clock a second thought. We remember exactly how much money we saved, yet seldom count where the time went.
