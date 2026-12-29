@@ -1,5 +1,5 @@
 ---
-source_sha256: 78ace9de019535002b510e1e0d63fd80080bfee19cf8de342aee817e11949d10
+source_sha256: 19d211f4fb06e8567abe9f204690cce15769a26be6766f8d892754f3908fe0b4
 title: "Programmers Collect Free Eggs Too. We Just Call Them Credits."
 date: 2026-12-28
 lang: en
@@ -30,3 +30,5 @@ Come to think of it, this habit did not begin with AI. Years ago it was grabbing
 Put the two side by side, though, and we are not necessarily any shrewder than the people queuing for eggs. Supermarkets do not hand out eggs in the morning out of charity; the point is to pull shoppers through the door so they pick up groceries or sit through a sales pitch. AI platforms offering time-limited credits, daily resets, and month-end expirations run on the same playbook—get you into the habit of reaching for the tool until your workflow sticks. Many older shoppers are actually quite clear-headed: they take the eggs, walk straight out, and never fall for overpriced supplements. Meanwhile, we pride ourselves on being tech-savvy, stay up late testing features and building a habit, and once the trial runs out, most of us end up paying the subscription fee anyway.
 
 Their eggs went straight into dinner that evening. The next time we open this pile of code we stayed up tinkering with, it will probably be while clearing space on the hard drive.
+
+Every generation has its own free eggs to collect. None of us has much room to laugh.
