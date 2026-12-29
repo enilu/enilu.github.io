@@ -1,5 +1,5 @@
 ---
-source_sha256: c125ba0298aedca866d7a8cde1300635b2ede77de0e0cfecc3abd4fe27b8fffa
+source_sha256: 32bef1e1c004e1dfdf70aaa56636be9a10f8b0658737d24fa9bb47f92048a0cb
 title: "Programmers Collect Free Eggs Too. We Just Call Them Credits."
 date: 2026-12-28
 lang: en
@@ -21,32 +21,12 @@ The code can be useless. The free allowance must not go unused.
   <figcaption>AI-generated editorial illustration, not an actual product interface.</figcaption>
 </figure>
 
-It is easy enough to understand the programmer. Collecting eggs sounds like chasing a bargain. Writing code with a new tool sounds rather more industrious. Even if the result goes unused, you can say you got familiar with a new tool.
+Collecting eggs sounds like chasing a bargain. Writing code with a new tool sounds rather more industrious—even if the result never gets used, you can still call it getting familiar with a new tool. To save a subscription fee, we spend an hour or two reading promotional rules, switching accounts, re-explaining the project context to another tool, and debugging whatever it generates, barely giving the clock a second thought. We remember exactly how much money we saved, yet seldom count where the time went.
 
-Usually, a small utility starts with something that needs doing. Accounts are tedious to organize, so write a script. Several files need the same manual changes every time, so automate them. You use the result, then fix whatever makes it awkward.
+Normally, a small utility starts with an actual problem. Bills are tedious to sort, so you write a script; a handful of files need the same manual edit every time, so you automate it. You put it to use right away and tweak whatever feels awkward. With free credits, that order easily flips: first comes the tool, then the scramble to invent a task for it. You generate a page, decide it looks decent, and tack on a backend; once that runs, why not add login too? Watching half a day's work materialize block by block with working buttons is genuinely satisfying. Why you started—or whether you will need it tomorrow—hardly seems to matter anymore.
 
-Free credits can reverse that order. First comes the tool, then the search for something to do with it. Generate a page, decide it looks good, and add a backend. With that in place, why not add login too? Features accumulate, while the reason for starting matters less and less.
+Come to think of it, this habit did not begin with AI. Years ago it was grabbing free cloud trial instances and hoarding discounted tech ebooks; later it was starring piles of GitHub repositories we would never open again; now it is chasing free credits across AI platforms. The giveaways keep changing, while the underlying math stays the same: as long as something is labeled free or limited-time, claiming it feels like a gain and leaving it untouched feels like a loss.
 
-It can be hard to stop. Something that used to take half a day now appears in front of you, section by section. That feels good. After finishing one tool, making another seems like little extra work. Whether any of it will be useful tomorrow can wait until tomorrow.
+Put the two side by side, though, and we are not necessarily any shrewder than the people queuing for eggs. Supermarkets do not hand out eggs in the morning out of charity; the point is to pull shoppers through the door so they pick up groceries or sit through a sales pitch. AI platforms offering time-limited credits, daily resets, and month-end expirations run on the same playbook—get you into the habit of reaching for the tool until your workflow sticks. Many older shoppers are actually quite clear-headed: they take the eggs, walk straight out, and never fall for overpriced supplements. Meanwhile, we pride ourselves on being tech-savvy, stay up late testing features and building a habit, and once the trial runs out, most of us end up paying the subscription fee anyway.
 
-The more you have written, the harder it becomes to admit you do not need it. You have already put in all this effort; surely it should amount to something. So you add features, hoping to turn it into something you will need one day.
-
-The allowance is getting used and the project looks increasingly substantial. It is easy to feel you have accomplished quite a lot. But ask whose problem it solves, and the answer might take a while.
-
-Of course, practising with free tools can teach you things. What I would want to know is where the learning actually happened.
-
-If you worked out how a piece of code works, or why a particular approach was unsuitable, the evening taught you something. But if you kept approving whatever the AI wrote and sent every error straight back, you might end up with a working program without understanding how it got there. On the next project, you may have to ask everything again.
-
-There is also the time involved. We count other people's time quite carefully and are rather less precise with our own.
-
-Watching older people queue, we wonder whether they could spend that hour better. Then we spend our own time studying promotional rules, switching tools, explaining the project all over again, and debugging the code to save a subscription fee. That usually gets counted as tinkering with technology.
-
-The money was saved, and the time was spent. If it was fun, fine; people can spend an evening gaming too. Enjoying yourself and becoming more efficient are different things. There is no need to insist that the former was the latter.
-
-And if you actually use generated code over the long term, there is more work ahead. Open it after a while, for instance, and the environment may have changed or a dependency may refuse to install. An input you had not considered can cause another error. Someone still needs to read the code, find the cause, and fix it.
-
-Generating it may be cheap. Whether you are willing to look after it later often says more about whether you need it. If you use a tool every day, you will find a way to finish it even when credits run short. If you used it once and never wanted to open it again, another allowance might only produce another folder.
-
-That is why I think the joke works best at our own expense. The eggs older people bring home can go into dinner that evening. Programmers cannot always say when they will use the code they collected.
-
-Next time another new project sounds tempting, try opening the last one first. Use it for something, and fix whatever gets in the way. If even opening it feels unappealing, going to bed early tonight will not have cost you anything.
+Their eggs went straight into dinner that evening. The next time we open this pile of code we stayed up tinkering with, it will probably be while clearing space on the hard drive.
