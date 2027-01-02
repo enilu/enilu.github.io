@@ -1,5 +1,5 @@
 ---
-source_sha256: 512117c8898d3e2295ba4c8aeefae48afe7d11690fa8313a2b92b882bd0ddb22
+source_sha256: 371b5e48bf4cc7067edfdf21a883584ee13f97863e55a75fcf62feb80f501dcf
 title: "Hexa, an Offline Password Vault I Built"
 date: 2026-12-12
 lang: en
@@ -34,4 +34,4 @@ The Windows app uses Rust and GPUI Kit, and the Android app uses Kotlin and Jetp
 
 Most of the time, I open the vault to add or edit a record or look one up. I built the interface and features around those tasks. Passwords are hidden by default, and you can reveal or copy them when needed. You can lock the vault when you’re done, and it also locks itself after a period of inactivity.
 
-Hexa’s source code is available under the MIT license. [Source on GitHub](https://github.com/enilu/hexa) · [Download Hexa](https://hexa.microapp.store/download/)
+Hexa’s source code is available under the MIT license. [Source on GitHub](https://github.com/enilu/hexa) · [Website](https://hexa.microapp.store/) · [Download Hexa](https://hexa.microapp.store/download/)

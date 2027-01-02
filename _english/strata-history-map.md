@@ -1,5 +1,5 @@
 ---
-source_sha256: 1f4eb4c2dd16162b61966974de039fd5a28c95a54dfd4c4aaaee956e09d8f0fc
+source_sha256: 9cc2d489f59b1c06c75ba15e0c4fe8115f366ca99f12e416b099d94270bf0ee4
 title: "Strata: A Map of What Happened Here"
 date: 2026-11-23
 lang: en
@@ -56,4 +56,4 @@ I used AI to write Strata. Its contributions include the map, search, and detail
 
 The historical content has its own editorial rules. For example, a memorial museum can be a place on the map. To record it as a stop in someone's life, there needs to be evidence that the person actually went there. When the location or the history of a proposed entry still needs checking, it stays on the research list until there's enough evidence to consider putting it on the map.
 
-To try Strata, open it in your phone's browser. There's also an Android download on the home page. Search for somewhere you already know, read its story, then use the nearby option to see what else is around it. [Open the Strata history map](https://strata.enilu.cn/).
+To try Strata, open it in your phone's browser. There's also an Android download on the home page. Search for somewhere you already know, read its story, then use the nearby option to see what else is around it. [Open the Strata history map](https://strata.enilu.cn/en/).

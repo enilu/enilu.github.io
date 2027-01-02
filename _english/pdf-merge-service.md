@@ -1,5 +1,5 @@
 ---
-source_sha256: 5fdce24d89738d935ad29ea5f1b4f685aecb8a1a671f60cd2253c82ec3975a06
+source_sha256: 1ade7f44848517a67cf682116ddc50bd8cec72efc516a694a8327ebe3526db44
 title: "PDF Merging: Input Order, Page Copying and Failure Cleanup"
 date: '2018-07-12'
 lang: en
@@ -53,6 +53,8 @@ Encrypted PDFs require legitimately obtained passwords and explicit decryption f
 Use an isolated directory and server-generated filenames per task. Bound file counts, sizes, processing time and concurrency. Preserve the client's chosen order separately from arrival order. Offer downloading only after output completes, and expire old tasks.
 
 At minimum, verify page count, first and last pages, input order, differing page sizes and corrupt files. Users should know which input failed instead of receiving an apparently complete result with missing pages.
+
+I also built a browser-based version in Toolbox that processes files locally without uploading them to a server. If you just need to combine a few PDFs in order, you can try the [PDF Merge tool](https://toolbox.microapp.store/tools/pdf-merge/) directly.
 
 **References**
 

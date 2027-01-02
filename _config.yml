@@ -156,4 +156,4 @@ paginate: 10
 
 paginate_path: "/page:num/"
 #some customer parameters
-img_url: http://enilu.github.io/assets/images
+img_url: https://blog.enilu.cn/assets/images

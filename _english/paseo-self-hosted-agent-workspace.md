@@ -1,5 +1,5 @@
 ---
-source_sha256: 221f6beccf52848755b42034dcdd13e7603e9e37142790334363f013c453cacc
+source_sha256: 9924f3c26540c7706b14d999aab5fa222b4afa13e171e286e84c735d2ad9adb3
 title: "Paseo: Managing Your AI Development Workspace from Desktop and Phone"
 date: 2026-11-02
 lang: en
@@ -124,3 +124,5 @@ Custom desktop builds can disable automatic updates, with manually maintained re
 Paseo is worth trying if you use several agents, work on concurrent tasks or want to follow development after leaving your desk. Prepare at least one installed and authenticated agent CLI, then start with the [official desktop app](https://paseo.sh/download) or [getting-started documentation](https://paseo.sh/docs).
 
 Start with a familiar repository and a small change, then inspect the diff, run tests and check the behavior. Once that workflow feels useful, add parallel tasks and remote access, judging whether they reduce switching and environment recovery.
+
+I put the interface and packaging notes for my own custom build on the [Paseo Native](https://microapp.store/paseo/) page.

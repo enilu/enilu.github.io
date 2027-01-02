@@ -1,5 +1,5 @@
 ---
-source_sha256: f1966f6acd446a9a100c3ac8aa68d0bb1218d4671818644bcc32b3bb7922ad72
+source_sha256: ab85ea7eb7ade58de51772bbbe7d64ae8e5f060739605997e93ff8ab69432599
 title: "Sharpening My Developer Tools for the AI Era"
 date: 2026-10-22
 lang: en
@@ -158,5 +158,7 @@ Whether a change is worth making depends on how often the friction occurs. An oc
 Resource consumption belongs in that calculation too. Although I appreciate the implementation approaches used by DBX and Zed, Tabby and the Paseo desktop client I use are themselves built with Electron. My choices are based on whether the problem solved justifies the resource and maintenance cost, rather than rejecting an application on the basis of its framework name.
 
 When evaluating the next tool, I will again ask whether it reuses existing state, exposes callable capabilities, returns verifiable results, and has a maintenance cost I can afford.
+
+Besides the larger tools in my development setup, I have also packaged small everyday utilities into a desktop app and local web tools, collected in [Dev Toolbox](https://toolbox.microapp.store/). They cover tasks like merging PDFs, converting images to PDF, and formatting JSON, so I do not have to hunt down an online site for small jobs.
 
 There is an old saying: to do good work, first sharpen your tools. With AI participating in development, a good tool should be comfortable for me while remaining accessible to an agent, understandable in its inputs and outputs, and accountable for its results. Improving that interface can remove more daily context copying and explanation than switching to yet another model.
